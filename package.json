@@ -1,0 +1,14 @@
+{
+  "name": "prisma-27943",
+  "packageManager": "yarn@4.9.1",
+  "dependencies": {
+    "express": "^5.1.0",
+    "tsoa": "^6.6.0"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2"
+  }
+}
